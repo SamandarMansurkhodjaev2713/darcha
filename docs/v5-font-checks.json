@@ -1,0 +1,40 @@
+[
+  {
+    "font": "podkova",
+    "bytes": 61880,
+    "axes": [
+      [
+        "wght",
+        400.0,
+        800.0
+      ]
+    ],
+    "missing": {
+      "Russian": [],
+      "English": [],
+      "Uzbek Latin": []
+    },
+    "glyphs": 890,
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/podkova/Podkova%5Bwght%5D.ttf"
+  },
+  {
+    "font": "golos-text",
+    "bytes": 76684,
+    "axes": [
+      [
+        "wght",
+        400.0,
+        900.0
+      ]
+    ],
+    "missing": {
+      "Russian": [],
+      "English": [],
+      "Uzbek Latin": [
+        "ʻ"
+      ]
+    },
+    "glyphs": 566,
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/golostext/GolosText%5Bwght%5D.ttf"
+  }
+]

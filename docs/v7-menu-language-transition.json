@@ -1,0 +1,97 @@
+{
+  "samples": 48,
+  "duration": 6390,
+  "phases": [
+    {
+      "key": "/en/|has-motion v5-motion||hidden|true|0s",
+      "start": 1,
+      "end": 342,
+      "frames": 11,
+      "fromY": 775.2,
+      "toY": 775.2,
+      "reverseVisibleSteps": 0,
+      "headerBackground": "rgb(246, 241, 231)",
+      "headerOpacity": "1",
+      "fromMain": "1",
+      "toMain": "1",
+      "scroll": 3512
+    },
+    {
+      "key": "/en/|has-motion v5-motion navigation-prepare|page|visible|true|0s",
+      "start": 358,
+      "end": 391,
+      "frames": 2,
+      "fromY": 775.2,
+      "toY": 775.2,
+      "reverseVisibleSteps": 0,
+      "headerBackground": "rgb(246, 241, 231)",
+      "headerOpacity": "1",
+      "fromMain": "1",
+      "toMain": "1",
+      "scroll": 3512
+    },
+    {
+      "key": "/en/|has-motion v5-motion navigation-exit|page|visible|true|0.28s",
+      "start": 441,
+      "end": 659,
+      "frames": 9,
+      "fromY": 750.5,
+      "toY": 1.5,
+      "reverseVisibleSteps": 0,
+      "headerBackground": "rgb(246, 241, 231)",
+      "headerOpacity": "1",
+      "fromMain": "1",
+      "toMain": "1",
+      "scroll": 3512
+    },
+    {
+      "key": "/en/|has-motion v5-motion navigation-exit|page|visible|false|0.28s",
+      "start": 684,
+      "end": 696,
+      "frames": 2,
+      "fromY": 0,
+      "toY": 0,
+      "reverseVisibleSteps": 0,
+      "headerBackground": "rgb(246, 241, 231)",
+      "headerOpacity": "1",
+      "fromMain": "1",
+      "toMain": "1",
+      "scroll": 3512
+    },
+    {
+      "key": "/uz/|loading||||",
+      "start": 724,
+      "end": 724,
+      "frames": 1,
+      "reverseVisibleSteps": 0
+    },
+    {
+      "key": "/uz/|navigation-enter has-motion v5-motion|page|visible|false|0s",
+      "start": 782,
+      "end": 1809,
+      "frames": 3,
+      "fromY": 0,
+      "toY": 0,
+      "reverseVisibleSteps": 0,
+      "headerBackground": "rgba(0, 0, 0, 0)",
+      "headerOpacity": "1",
+      "fromMain": "1",
+      "toMain": "1",
+      "scroll": 0
+    },
+    {
+      "key": "/uz/|has-motion v5-motion|page|hidden|false|0s",
+      "start": 2828,
+      "end": 6390,
+      "frames": 20,
+      "fromY": 775.2,
+      "toY": 775.2,
+      "reverseVisibleSteps": 0,
+      "headerBackground": "rgba(0, 0, 0, 0)",
+      "headerOpacity": "1",
+      "fromMain": "1",
+      "toMain": "1",
+      "scroll": 3594
+    }
+  ]
+}

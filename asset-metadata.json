@@ -1,0 +1,391 @@
+{
+  "cafe-guests": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 361350,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/7skcboshrn0rdnxofAe17921643485931_l.webp",
+    "original_file": "gazeta-01.webp",
+    "alt_ru": "Гости за столами во дворе Darcha",
+    "caption_ru": "Гости во дворе",
+    "small": null,
+    "watermark_preserved": true,
+    "alt": {
+      "ru": "Гости за столами во дворе Darcha",
+      "uz": "Darcha hovlisidagi stollar atrofida mehmonlar",
+      "en": "Guests at tables in Darcha’s courtyard"
+    },
+    "caption": {
+      "ru": "Гости во дворе",
+      "uz": "Hovlidagi mehmonlar",
+      "en": "Guests in the courtyard"
+    },
+    "watermark_status": "No visible watermark in supplied original; original unchanged"
+  },
+  "cafe-courtyard": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 1459668,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/4ogjelcaanr61IuucAs17921650919072_l.webp",
+    "original_file": "gazeta-02.webp",
+    "alt_ru": "Гости Darcha за столами под деревом хурмы",
+    "caption_ru": "Столы под хурмой",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "cafe-courtyard-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Гости Darcha за столами под деревом хурмы",
+      "uz": "Darcha hovlisida xurmo daraxti ostidagi stollarda mehmonlar",
+      "en": "Guests at tables under a persimmon tree in Darcha’s courtyard"
+    },
+    "caption": {
+      "ru": "Столы под хурмой",
+      "uz": "Xurmo tagidagi stollar",
+      "en": "Tables under the persimmon tree"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "founder-fatima": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 585302,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/a7i7ei5n5u0m65zzfbS17921650981549_l.webp",
+    "original_file": "gazeta-04.webp",
+    "alt_ru": "Соосновательница ICHKARI Фатима Арифджанова на веранде",
+    "caption_ru": "Фатима Арифджанова",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "founder-fatima-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Соосновательница ICHKARI Фатима Арифджанова на веранде",
+      "uz": "ICHKARI hammuassisi Fatima Arifjanova ayvonda",
+      "en": "ICHKARI co-founder Fatima Arifjanova on the veranda"
+    },
+    "caption": {
+      "ru": "Фатима Арифджанова",
+      "uz": "Fatima Arifjanova",
+      "en": "Fatima Arifjanova"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "house-entrance": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 1006696,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/b70ssqhrtc02fYCU1wD17921651064559_l.webp",
+    "original_file": "gazeta-06.webp",
+    "alt_ru": "Оливковый фасад ICHKARI с открытыми деревянными воротами",
+    "caption_ru": "Вход с улицы Беларик",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "house-entrance-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Оливковый фасад ICHKARI с открытыми деревянными воротами",
+      "uz": "ICHKARIning zaytun rangli fasadi va ochiq yog‘och darvozasi",
+      "en": "ICHKARI’s olive-coloured facade and open wooden gate"
+    },
+    "caption": {
+      "ru": "Вход с улицы Беларик",
+      "uz": "Belariq ko‘chasidan kirish",
+      "en": "Entrance from Belarik Street"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "carved-door": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 1006370,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/0ld22dbiesh3cw92NUB17921650951705_l.webp",
+    "original_file": "gazeta-08.webp",
+    "alt_ru": "Резная деревянная дверь с металлическими деталями; за ней виден двор",
+    "caption_ru": "Резная дверь",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "carved-door-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Резная деревянная дверь с металлическими деталями; за ней виден двор",
+      "uz": "O‘ymakor yog‘och eshik va uning ortida ko‘rinayotgan hovli",
+      "en": "A carved wooden door with metal details and a view into the courtyard"
+    },
+    "caption": {
+      "ru": "Резная дверь",
+      "uz": "O‘ymakor eshik",
+      "en": "Carved wooden door"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "cafe-kitchen": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 928766,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/elssqvstbn385n94joD17921650219379_l.webp",
+    "original_file": "gazeta-10.webp",
+    "alt_ru": "Повар готовит во дворе у казанов",
+    "caption_ru": "Кухня во дворе",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "cafe-kitchen-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Повар готовит во дворе у казанов",
+      "uz": "Hovlida qozonlar yonida taom tayyorlayotgan oshpaz",
+      "en": "A cook preparing food beside cauldrons in the courtyard"
+    },
+    "caption": {
+      "ru": "Кухня во дворе",
+      "uz": "Hovlidagi oshxona",
+      "en": "The courtyard kitchen"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "seasonal-fruit": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 983408,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/g80ehksoq01l3NAJwVe17921650365796_l.webp",
+    "original_file": "gazeta-12.webp",
+    "alt_ru": "Дыни и арбуз у дерева во дворе ICHKARI",
+    "caption_ru": "Сезонные плоды",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "seasonal-fruit-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Дыни и арбуз у дерева во дворе ICHKARI",
+      "uz": "ICHKARI hovlisidagi daraxt yonida qovunlar va tarvuz",
+      "en": "Melons and a watermelon beside a tree in ICHKARI’s courtyard"
+    },
+    "caption": {
+      "ru": "Сезонные плоды",
+      "uz": "Mavsumiy mevalar",
+      "en": "Seasonal fruit"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "painted-wood": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 1456064,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/23kfcf2srqdoartKO8u17921650183536_l.webp",
+    "original_file": "gazeta-14.webp",
+    "alt_ru": "Старая деревянная створка с красной, синей и зелёной росписью",
+    "caption_ru": "Роспись по дереву",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "painted-wood-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Старая деревянная створка с красной, синей и зелёной росписью",
+      "uz": "Qizil, ko‘k va yashil naqshlar bilan bezatilgan eski yog‘och tavaqa",
+      "en": "An old wooden panel painted in red, blue and green"
+    },
+    "caption": {
+      "ru": "Роспись по дереву",
+      "uz": "Yog‘ochdagi naqshlar",
+      "en": "Painted wood"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "library-room": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 1181932,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/2ov7pugdu68k34PoO7K17921650718237_l.webp",
+    "original_file": "gazeta-16.webp",
+    "alt_ru": "Библиотека ICHKARI: столы, красные диваны, книги и керамика",
+    "caption_ru": "Библиотека",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "library-room-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Библиотека ICHKARI: столы, красные диваны, книги и керамика",
+      "uz": "ICHKARI kutubxonasi: stollar, qizil divanlar, kitoblar va kulolchilik buyumlari",
+      "en": "ICHKARI’s library with tables, red sofas, books and ceramics"
+    },
+    "caption": {
+      "ru": "Библиотека",
+      "uz": "Kutubxona",
+      "en": "Library"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "cafe-veranda": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 649860,
+    "credit": "Евгений Сорочин / Gazeta",
+    "source": "https://www.gazeta.uz/ru/2026/10/20/ichkari/",
+    "image_url": "https://www.gazeta.uz/media/img/2026/10/qtdl7siirpj13pF58pi17921650661876_l.webp",
+    "original_file": "gazeta-20.webp",
+    "alt_ru": "Стол с посудой и угощением у белых окон на веранде",
+    "caption_ru": "Веранда",
+    "small": {
+      "width": 680,
+      "height": 453,
+      "file": "cafe-veranda-sm.webp"
+    },
+    "watermark_preserved": false,
+    "alt": {
+      "ru": "Стол с посудой и угощением у белых окон на веранде",
+      "uz": "Ayvondagi oq derazalar yonida idishlar va taom qo‘yilgan stol",
+      "en": "A laid table beside white windows on the veranda"
+    },
+    "caption": {
+      "ru": "Веранда",
+      "uz": "Ayvon",
+      "en": "Veranda"
+    },
+    "retouch": {
+      "method": "Built-in imagegen retouch of corner crop; localized ImageMagick compositing into original",
+      "bounds": {
+        "x": 990,
+        "y": 738,
+        "width": 210,
+        "height": 62
+      },
+      "outside_region_pixel_exact": true,
+      "full_size_encoding": "lossless WebP"
+    }
+  },
+  "newspapers": {
+    "width": 1600,
+    "height": 1200,
+    "bytes": 141970,
+    "credit": "Махбуба Исроилова / Anhor",
+    "source": "https://anhor.uz/ru/kul-tura/ichkari-tashkent-suzane-kinematograf",
+    "image_url": "https://cdn.anhor.uz/gallery/0799b0ee-a1d5-4123-ac78-73402fcfc98a/v0/xl.webp",
+    "original_file": "anhor-03.webp",
+    "alt_ru": "Газеты над письменным столом с бумагой и ручками в экспозиции ICHKARI",
+    "caption_ru": "Газеты и письма",
+    "small": null,
+    "watermark_preserved": true,
+    "alt": {
+      "ru": "Газеты над письменным столом с бумагой и ручками в экспозиции ICHKARI",
+      "uz": "ICHKARI ekspozitsiyasida qog‘oz va ruchkalar qo‘yilgan yozuv stoli ustida gazetalar",
+      "en": "Newspapers above a writing desk with paper and pens in ICHKARI’s exhibition"
+    },
+    "caption": {
+      "ru": "Газеты и письма",
+      "uz": "Gazetalar va maktublar",
+      "en": "Newspapers and letters"
+    }
+  }
+}

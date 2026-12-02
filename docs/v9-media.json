@@ -1,0 +1,70 @@
+{
+  "method": "ffmpeg libwebp quality 94 compression_level 6, same dimensions; originals retained",
+  "items": [
+    {
+      "asset": "cafe-courtyard",
+      "original_bytes": 1459668,
+      "delivery_bytes": 503546,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "asset": "founder-fatima",
+      "original_bytes": 585302,
+      "delivery_bytes": 135356,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "asset": "house-entrance",
+      "original_bytes": 1006696,
+      "delivery_bytes": 309992,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "asset": "carved-door",
+      "original_bytes": 1006370,
+      "delivery_bytes": 292800,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "asset": "cafe-kitchen",
+      "original_bytes": 928766,
+      "delivery_bytes": 282438,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "asset": "seasonal-fruit",
+      "original_bytes": 983408,
+      "delivery_bytes": 297196,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "asset": "painted-wood",
+      "original_bytes": 1456064,
+      "delivery_bytes": 490732,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "asset": "library-room",
+      "original_bytes": 1181932,
+      "delivery_bytes": 340500,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "asset": "cafe-veranda",
+      "original_bytes": 649860,
+      "delivery_bytes": 183240,
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "original_bytes": 9258066,
+  "delivery_bytes": 2835800
+}
